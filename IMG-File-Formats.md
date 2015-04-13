@@ -9,7 +9,7 @@ The first .IMG file type holds **sprite data**. The sprite data is stored in a *
 
 An example of this format can be found in the **...\TwelveSky1\G03_GDATA\D01_GIMAGE2D\001** directory.
 
-More information on the IMG Sprite format can be found here: **HERE!!!**
+More information on the IMG Sprite format can be found here: **[IMG Sprite Format](https://github.com/LiamKarlMitchell/InfiniteSky/wiki/IMG-File-Format-%28Sprite%29)**
 
 ###2.IMG Text
 The second .IMG file type holds **text data** such as in game object names, item name, text, etc. The method in which the data within this .IMG format is stored, is currently **unknown**.
