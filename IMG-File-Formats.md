@@ -1,4 +1,4 @@
-#.IMG file format
+#.IMG file formats
 
 The .IMG file format is used extensively in TwelveSky. However there are at least **3 known** types of IMG file formats - **none** of which, are related in structure.
 
