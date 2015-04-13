@@ -77,3 +77,7 @@ Note: In TS2 the Game Data .IMG files were compressed in the same way in TS1 the
 IMGTool
 https://www.dropbox.com/s/f477qkrp7ibnxck/IMGTools.rar?dl=0
 But it won't work every time it does not generate a ddsH according to your dds.
+
+Convert 2 DDS online.
+http://online-converting.com/image/convert2dds/
+An online tool for converting png to dds etc.
