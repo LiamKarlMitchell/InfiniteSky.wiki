@@ -133,3 +133,7 @@ An online tool for converting DDS to png.
 http://www.majorgeeks.com/files/details/ip_sniffer.html
 Menu Path: Tools>System>Compress(Zlib)
 A utility that comes with at zlib compressor and uncompressor. (Use at your own risk. Scan before using!)
+
+* zlib home page:
+http://www.zlib.net/
+Information about how to use zlib, and a place where the zlib library/sourcecode can be downloaded.
