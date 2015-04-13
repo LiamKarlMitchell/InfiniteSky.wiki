@@ -7,14 +7,14 @@ It also contains a form of a QuadTree which seems to be split serialized into th
 Anywhere on a XZ coord that does not have a Y on a triangle under it is not walkable.
 
 
+These files have quite a detailed structure. @LiamKarlMitchell or @Ane2 can write about it more later.
+
 
 We load the mesh from these files for pathfinding.
 However we have exported it to an OBJ and optimized with a program called [Atangeo Balancer](http://www.atangeo.com/products)
 
 Please see our document here on polygon reduction.
 https://docs.google.com/document/d/1TLX8mAcPRLdz4WIq_lkbNQckFZxQG-KLsaIV8wr-CxU/edit?usp=sharing
-
-
 
 
 Path Finding is another topic we can go into later when @Ane2 has coded it.
