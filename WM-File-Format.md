@@ -1,0 +1,26 @@
+The .WM files can be found in `G03_GDATA\D07_GWORLD`
+ 
+It is safe to think of them as World Mesh files.
+They contain the walkable area in the form of triangles that are all joined up.
+It also contains a form of a QuadTree which seems to be split serialized into the file.
+
+Anywhere on a XZ coord that does not have a Y on a triangle under it is not walkable.
+
+
+
+We load the mesh from these files for pathfinding.
+However we have exported it to an OBJ and optimized with a program called [Atangeo Balancer](http://www.atangeo.com/products)
+
+Please see our document here on polygon reduction.
+https://docs.google.com/document/d/1TLX8mAcPRLdz4WIq_lkbNQckFZxQG-KLsaIV8wr-CxU/edit?usp=sharing
+
+
+
+
+Path Finding is another topic we can go into later when @Ane2 has coded it.
+
+Look at:
+http://www.arongranberg.com/astar/docs/graph_types.php
+http://gamedev.stackexchange.com/questions/68302/how-does-the-simple-stupid-funnel-algorithm-work
+A*
+http://www.ai-blog.net/archives/000152.html
