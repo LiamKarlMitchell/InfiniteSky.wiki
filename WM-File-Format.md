@@ -4,6 +4,8 @@ It is safe to think of them as World Mesh files.
 They contain the walkable area in the form of triangles that are all joined up.
 It also contains a form of a QuadTree which seems to be split serialized into the file.
 
+https://www.youtube.com/watch?v=FX1b2OpoCFE
+
 Anywhere on a XZ coord that does not have a Y on a triangle under it is not walkable.
 
 
