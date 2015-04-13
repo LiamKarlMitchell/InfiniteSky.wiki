@@ -1,4 +1,4 @@
-_This page is about the .IMG sprite file format. For information about other IMG format types check out this page: PAGE!!!_
+_This page is about the .IMG sprite file format. For information about other IMG format types check out this page: **[IMG Format Types](https://github.com/LiamKarlMitchell/InfiniteSky/wiki/IMG-File-Formats)**_
 
 #About IMG format
 The .IMG (sprite) file format is a compressed **zlib archive** holding a **DDS texture.** IMG files are known to hold only 1 single texture (not including mipmaps).
