@@ -69,6 +69,8 @@ Inside `G03_GDATA\D01_GIMAGE2D\` you will find the following kinds of sprites/te
 | 008 | Loading Screens |
 | 010 | Effects |
 
+Inside `G03_GDATA\D07_GWORLD` There are Minimap files. 3 zoom levels for each.
+
 Note: In TS2 the Game Data .IMG files were compressed in the same way in TS1 they are uncompressed.
 
 
