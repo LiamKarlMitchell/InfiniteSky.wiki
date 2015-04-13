@@ -57,7 +57,7 @@ That is to say: the ddsH header is **36 Bytes** in size. After the 36 bytes, the
 
 It isn't exactly clear how this definition works - seeing that the DDS data defines it's own compression as well. Also, some ddsH headers have mismatched compressions that don't match the DDS file itself - although mismatched, the IMG still seems to work.
 
-Although this phenomenon seems to work at times, it is recommended that when repackaging a IMG file **compression,** the **DDS's compression,** and **ddsType** all all be defined to agree with each other.
+Although this phenomenon seems to work at times, it is recommended that when repackaging a IMG file **compression,** the **DDS's compression,** and **ddsType** all be defined to agree with each other.
 
 (It should be noted that compression **might** be used by the engine, and **not so much** for the DDS itself. This conclusion is drawn because some times the ddsh's compressions don't match the DDS)
 
@@ -70,6 +70,7 @@ Although this phenomenon seems to work at times, it is recommended that when rep
 * **ddsFileSize** (offset 32 bytes) describes the size of the actual DDS.
 
 * **DDS[ddsFileSize]**  The DDS file itself. The size of which is described by **ddsFileSize.**
+
 (It should be noted that the **unknown variables** seem to be constant amongst ddsH headers. Therefore, their functions aren't exactly known. Also, the **unknown variables** might hold data pertaining to bits per pixel? or version info? direct x sprite drawing region data?)
 
 
@@ -137,3 +138,9 @@ A utility that comes with at zlib compressor and uncompressor. (Use at your own 
 * zlib home page:
 http://www.zlib.net/
 Information about how to use zlib, and a place where the zlib library/sourcecode can be downloaded.
+
+* offzip:
+http://aluigi.altervista.org/mytoolz/offzip.zip
+a command line tool that can be handy for extracting compressed data from any file that uses zlib
+without knowing the structure of that file.
+(compressed zlib data starts with an x)
