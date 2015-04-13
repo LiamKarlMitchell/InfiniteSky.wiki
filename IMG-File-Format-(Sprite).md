@@ -125,7 +125,7 @@ But it won't work every time it does not generate a ddsH according to your dds.
 http://online-converting.com/image/convert2dds/
 An online tool for converting png to dds etc.
 
-*Convert image to PNG:
+* Convert image to PNG:
 http://image.online-convert.com/convert-to-png
 An online tool for converting DDS to png.
 
