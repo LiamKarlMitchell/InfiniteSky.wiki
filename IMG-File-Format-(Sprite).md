@@ -115,7 +115,7 @@ Inside `G03_GDATA\D07_GWORLD` There are Minimap files. 3 zoom levels for each.
 Note: In TS2 the Game Data .IMG files were compressed in the same way in TS1 they are uncompressed.
 
 
-# Tools for working with .IMG
+# Tools for working with .IMG/.DDS
 
 IMGTool
 https://www.dropbox.com/s/f477qkrp7ibnxck/IMGTools.rar?dl=0
@@ -124,3 +124,12 @@ But it won't work every time it does not generate a ddsH according to your dds.
 Convert 2 DDS online.
 http://online-converting.com/image/convert2dds/
 An online tool for converting png to dds etc.
+
+Convert image to PNG:
+http://image.online-convert.com/convert-to-png
+An online tool for converting DDS to png.
+
+IP Sniffer:
+http://www.majorgeeks.com/files/details/ip_sniffer.html
+Menu Path: Tools>System>Compress(Zlib)
+A utility that comes with at zlib compressor and uncompressor. (Use at your own risk. Scan before using!)
