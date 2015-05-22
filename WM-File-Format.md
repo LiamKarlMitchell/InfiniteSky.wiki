@@ -26,3 +26,26 @@ http://www.arongranberg.com/astar/docs/graph_types.php
 http://gamedev.stackexchange.com/questions/68302/how-does-the-simple-stupid-funnel-algorithm-work
 A*
 http://www.ai-blog.net/archives/000152.html
+
+
+
+
+# Structure
+
+
+```C++
+struct Vec3  {
+  float x, y, z;
+}
+
+struct QuadtreeNode {
+  Vec3 boxMin;
+  Vec3 boxMax;
+  unsigned int trisNumber;
+  byte useTris; // maybe this was unsigned int....
+  // some gaps 
+  unsigned int * trisIndex; // 1 for each trisNumber if useTris is set to true
+  unsigned int childNodes[4]; // Only 4 children can be had for each node in quad tree they divide by factor of 2.
+
+}
+```
