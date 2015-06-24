@@ -114,6 +114,7 @@ Inside `G03_GDATA\D01_GIMAGE2D\` you will find the following kinds of sprites/te
 Inside `G03_GDATA\D07_GWORLD` There are Minimap files. 3 zoom levels for each.
 
 Note: In TS2 the Game Data .IMG files were compressed in the same way in TS1 they are uncompressed.
+Note: In the old (beta?) version of TS1 (Chinese version) the game data files are compressed. The structures are also smaller in size and have different lengths for text/descriptions etc.
 
 
 # Tools for working with .IMG/.DDS
