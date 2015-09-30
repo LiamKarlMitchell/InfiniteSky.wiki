@@ -4,7 +4,8 @@ I will write more about them later :).
 
 
 
-`//--------------------------------------
+```
+//--------------------------------------
 //--- 010 Editor v5.0 Binary Template
 //
 // File: *.SOBJECT *.MOBJECT
@@ -41,4 +42,4 @@ typedef struct {
 LittleEndian(); 
 uint count;
 record records[count] <optimize=false>;
-`
+```
