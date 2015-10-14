@@ -1,4 +1,7 @@
-This file contains information.
+This file contains information about experience and statpoints or values for each level.
+
+I have put it into a spreadsheet here: https://docs.google.com/spreadsheets/d/1OI6S8ArxiAxSrJDkfmUB463c0kj_CvqAS_2x4FtRaYM/edit#gid=1354581003
+
 010 Template.
 
 ```
