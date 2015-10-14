@@ -1,5 +1,6 @@
 This file contains information.
 010 Template.
+
 `
 //--------------------------------------
 //--- 010 Editor v5.0 Binary Template
