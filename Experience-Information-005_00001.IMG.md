@@ -1,7 +1,7 @@
 This file contains information.
 010 Template.
 
-`
+```
 //--------------------------------------
 //--- 010 Editor v5.0 Binary Template
 //
@@ -49,4 +49,4 @@ typedef struct {
 LittleEndian();
 uint recordCount;
 expInfo infos[recordCount];
-`
+```
