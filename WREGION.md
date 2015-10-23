@@ -43,3 +43,8 @@ LittleEndian();
 uint count;
 record records[count] <optimize=false>;
 ```
+
+
+
+The spawns are all done in circles.
+But we are currently not sure if it is radius or diameter.
