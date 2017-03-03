@@ -145,3 +145,6 @@ http://aluigi.altervista.org/mytoolz/offzip.zip
 a command line tool that can be handy for extracting compressed data from any file that uses zlib
 without knowing the structure of that file.
 (compressed zlib data starts with an x)
+
+# TEX files
+Tex files are just renamed DDS files.
