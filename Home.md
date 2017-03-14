@@ -12,3 +12,11 @@ We have a module called vmscript which allows command and packet code to be relo
 
 It also allows us to deploy non critical updates without restarting the server.
 
+
+Glossary of file name extensions & terms.
+WM - Walk-able Mesh
+WG - World Geometry
+WP - World Particle
+WO - World Objects
+WREGION is a tad awkward, its used for a few things based on other parts of file name.
+
