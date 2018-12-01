@@ -32,11 +32,11 @@ The ddsH header has the following structure:
 ```
 unsigned int width;   // Width and Height of the image inside the dds that we want to show
 unsigned int height;  // This of this as the clipped region as DDS files in a power of 2 size.
-unsigned int unknown1; // 0x1
-unsigned int MipLevels; // 0x1
+unsigned int depth; // 0x1
+unsigned int mipLevels; // 0x1
 D3DFORMAT format; // (0x14 DXT1, 0x15 DXT3) See https://gist.github.com/LiamKarlMitchell/162474423d87180a8f8f903ed7dd9bb1#file-d3dformat-h for this enum (Extract from DX9 SDK)
-unsigned int unknown3; // 0x3
-unsigned int unknown4; // 0x2
+unsigned int resourceType; // 0x3
+unsigned int imageFileFormat; // 0x2
 char ddsType[4]; // (mismatched in some dds headers)
 unsigned int ddsFileSize;
 BYTE DDS[ddsFileSize]; // follows and is the size of ddsFileSize
