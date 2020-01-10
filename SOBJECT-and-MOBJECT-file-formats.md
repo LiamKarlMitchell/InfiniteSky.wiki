@@ -43,3 +43,6 @@ LittleEndian();
 uint count;
 record records[count] <optimize=false>;
 ```
+
+
+Note: In TS 2.5+ SOBJECT changed and became SOBJECT3.
