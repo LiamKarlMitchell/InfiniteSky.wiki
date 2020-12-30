@@ -33,8 +33,7 @@ void Vec3FWrite( VEC3F &v, string s )
 typedef struct
 {
     VEC3F value;
-} 
-Coordinates <read=CoordinatesRead>;
+} Coordinates <read=CoordinatesRead>;
 
 string CoordinatesRead ( Coordinates &c ) {
     return Vec3FRead(c.value);
