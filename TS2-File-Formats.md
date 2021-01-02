@@ -1,4 +1,4 @@
-Portal Information for Zones.
+# Portal Information for Zones.
 G02_GINFO\003.bin
 
 ```cpp
